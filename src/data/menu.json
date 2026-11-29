@@ -1,0 +1,342 @@
+{
+  "categories": [
+    {
+      "id": "cakes",
+      "title": "Cakes",
+      "description": "Classic favourites, signature flavours and celebratory creations. Celebration cakes can be customised to suit your occasion, theme and preferred flavour.",
+      "emoji": "🎂",
+      "groups": [
+        {
+          "title": "Classic Cakes",
+          "items": [
+            { "id": "cake-vanilla", "name": "Vanilla" },
+            { "id": "cake-chocolate", "name": "Chocolate" },
+            { "id": "cake-red-velvet", "name": "Red Velvet" },
+            { "id": "cake-truffle", "name": "Truffle" },
+            { "id": "cake-butterscotch", "name": "Butterscotch" },
+            { "id": "cake-mix-fruit", "name": "Mix Fruit" },
+            { "id": "cake-strawberry", "name": "Strawberry" },
+            { "id": "cake-blueberry", "name": "Blueberry" },
+            { "id": "cake-black-forest", "name": "Black Forest" },
+            { "id": "cake-pineapple", "name": "Pineapple" },
+            { "id": "cake-confetti", "name": "Confetti Cake" },
+            { "id": "cake-chocolate-strawberry", "name": "Chocolate Strawberry" }
+          ]
+        },
+        {
+          "title": "Signature & Special Cakes",
+          "items": [
+            { "id": "cake-biscoff", "name": "Biscoff" },
+            { "id": "cake-nutella", "name": "Nutella" },
+            { "id": "cake-chocolate-mousse", "name": "Chocolate Mousse" },
+            { "id": "cake-banana-strawberry", "name": "Banana Strawberry Cake" },
+            { "id": "cake-chai-pudding", "name": "Chai Pudding Cake" },
+            {
+              "id": "cake-strawberry-lemon",
+              "name": "Strawberry / Lemon Cake"
+            },
+            {
+              "id": "cake-pista-choco-strawberry",
+              "name": "Pista Choco Strawberry Cake"
+            },
+            { "id": "cake-rainbow", "name": "Rainbow Cake" },
+            { "id": "cake-litchi", "name": "Litchi Cake" },
+            { "id": "cake-coffee", "name": "Coffee Cake" },
+            {
+              "id": "cake-marble",
+              "name": "Marble Cake",
+              "searchQuery": "marble layer cake"
+            },
+            { "id": "cake-sooji-cream", "name": "Sooji Cream Cake" },
+            { "id": "cake-gulab-jamun", "name": "Gulab Jamun Cake" },
+            { "id": "cake-rasmalai", "name": "Rasmalai Cake" },
+            { "id": "cake-motichoor", "name": "Motichoor Cake" },
+            { "id": "cake-rose", "name": "Rose Cake" },
+            { "id": "cake-rose-pista", "name": "Rose Pista Cake" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dry-cakes",
+      "title": "Dry Cakes",
+      "description": "Comforting tea-time bakes and rich, flavourful loaves. Ask us about healthier ingredient options and customised loaf sizes.",
+      "emoji": "🍞",
+      "groups": [
+        {
+          "title": "From the Oven",
+          "items": [
+            {
+              "id": "dry-whole-wheat-jaggery",
+              "name": "Whole Wheat Jaggery Cake"
+            },
+            { "id": "dry-fruit-nut", "name": "Fruit & Nut Cake" },
+            { "id": "dry-chocolate", "name": "Chocolate Cake" },
+            { "id": "dry-double-chocolate", "name": "Double Chocolate Cake" },
+            { "id": "dry-carrot", "name": "Carrot Cake" },
+            { "id": "dry-lemon-drizzle", "name": "Lemon Drizzle Cake" },
+            {
+              "id": "dry-coconut-vanilla",
+              "name": "Coconut Vanilla with White Chocolate Drizzle Cake"
+            },
+            {
+              "id": "dry-marble",
+              "name": "Marble Cake",
+              "searchQuery": "marble loaf cake"
+            },
+            { "id": "dry-chocolate-banana", "name": "Chocolate Banana Cake" },
+            { "id": "dry-banana", "name": "Banana Cake" },
+            { "id": "dry-rasmalai", "name": "Rasmalai Cake" },
+            { "id": "dry-plum", "name": "Plum Cake" },
+            { "id": "dry-oreo-chocolate", "name": "Oreo Chocolate Cake" },
+            { "id": "dry-blueberry", "name": "Blueberry Dry Cake" },
+            { "id": "dry-butter", "name": "Butter Cake" },
+            { "id": "dry-orange", "name": "Orange Cake" },
+            { "id": "dry-sooji-jaggery", "name": "Sooji Jaggery Cake" },
+            { "id": "dry-dates-walnut", "name": "Dates & Walnut Cake" },
+            { "id": "dry-biscoff", "name": "Biscoff Cake" },
+            {
+              "id": "dry-pineapple-upside-down",
+              "name": "Pineapple Upside Down Cake"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cookies-biscuits",
+      "title": "Cookies & Biscuits",
+      "description": "Small-batch bakes, from everyday classics to indulgent bites. Fillings can be customised.",
+      "emoji": "🍪",
+      "groups": [
+        {
+          "title": "Classic & Wholesome",
+          "items": [
+            { "id": "cookie-butter", "name": "Butter Cookies" },
+            { "id": "cookie-oats-raisin", "name": "Oats & Raisin Cookies" },
+            { "id": "cookie-whole-wheat", "name": "Whole Wheat Cookies" },
+            { "id": "cookie-coconut", "name": "Coconut" },
+            { "id": "cookie-chocolate", "name": "Chocolate" },
+            { "id": "cookie-marble", "name": "Marble" },
+            { "id": "cookie-jeera", "name": "Jeera", "searchQuery": "cumin cookies" },
+            { "id": "cookie-cashew", "name": "Cashew" },
+            { "id": "cookie-ragi-chocolate", "name": "Ragi Chocolate" },
+            { "id": "cookie-methi-chilli", "name": "Methi Chilli Puff" }
+          ]
+        },
+        {
+          "title": "Signature & Savoury",
+          "items": [
+            { "id": "cookie-almonds", "name": "Almonds" },
+            { "id": "cookie-red-velvet", "name": "Red Velvet" },
+            { "id": "cookie-orange", "name": "Orange" },
+            { "id": "cookie-lemon-sugar", "name": "Lemon Sugar" },
+            { "id": "cookie-nutella", "name": "Nutella" },
+            { "id": "cookie-choco-chip", "name": "Choco Chip Cookies" },
+            { "id": "cookie-brookie", "name": "Brookie" },
+            { "id": "cookie-chilli-garlic", "name": "Chilli Garlic Crackers" },
+            {
+              "id": "cookie-brown-butter-biscoff",
+              "name": "Brown Butter Biscoff Cookie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cupcakes-muffins",
+      "title": "Cupcakes & Muffins",
+      "description": "Little treats with plenty of personality.",
+      "emoji": "🧁",
+      "groups": [
+        {
+          "title": "Classic Bases",
+          "items": [
+            { "id": "cupcake-chocolate", "name": "Chocolate" },
+            { "id": "cupcake-vanilla", "name": "Vanilla" },
+            { "id": "cupcake-red-velvet", "name": "Red Velvet" }
+          ]
+        },
+        {
+          "title": "Signature Flavours",
+          "items": [
+            { "id": "cupcake-cold-coffee", "name": "Cold Coffee Cupcake" },
+            { "id": "cupcake-cherry-almond", "name": "Cherry Almond" },
+            { "id": "cupcake-nutella", "name": "Nutella" },
+            { "id": "cupcake-rose", "name": "Rose" },
+            { "id": "cupcake-pista", "name": "Pista" },
+            { "id": "cupcake-banana", "name": "Banana" },
+            {
+              "id": "cupcake-any-flavour",
+              "name": "Or any cake flavour",
+              "searchQuery": "assorted cupcakes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brownies-blondies",
+      "title": "Brownies & Blondies",
+      "description": "Rich, fudgy and made for chocolate lovers.",
+      "emoji": "🍫",
+      "groups": [
+        {
+          "title": "Brownies",
+          "items": [
+            { "id": "brownie-triple-chocolate", "name": "Triple Chocolate Brownie" },
+            { "id": "brownie-cake", "name": "Cake Brownie" },
+            { "id": "brownie-fudge", "name": "Fudge Brownie" },
+            { "id": "brownie-pista", "name": "Pista Brownie" },
+            { "id": "brownie-biscoff", "name": "Biscoff Brownie" },
+            { "id": "brownie-peanut-butter", "name": "Peanut Butter Brownie" }
+          ]
+        },
+        {
+          "title": "More Indulgent Bakes",
+          "items": [
+            { "id": "brownie-dates-walnut", "name": "Dates & Walnut Brownie" },
+            { "id": "blondie-almond", "name": "Almond Blondie" },
+            { "id": "blondie-rose-pista", "name": "Rose Pista Blondie" },
+            { "id": "brownie-nutella", "name": "Nutella Brownie" },
+            { "id": "brownie-chocolate-loaded", "name": "Chocolate Loaded Brownie" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheesecakes",
+      "title": "Cheesecakes",
+      "description": "Baked & No-Bake Cheesecakes — choose your favourite.",
+      "emoji": "🍰",
+      "groups": [
+        {
+          "title": "Cheesecake Flavours",
+          "items": [
+            { "id": "cheese-strawberry", "name": "Strawberry" },
+            { "id": "cheese-strawberry-biscoff", "name": "Strawberry Biscoff" },
+            { "id": "cheese-biscoff", "name": "Biscoff" },
+            { "id": "cheese-oreo", "name": "Oreo" },
+            { "id": "cheese-chocolate", "name": "Chocolate" }
+          ]
+        },
+        {
+          "title": "More Flavours",
+          "items": [
+            { "id": "cheese-blueberry", "name": "Blueberry" },
+            { "id": "cheese-motichoor", "name": "Motichoor" },
+            { "id": "cheese-nutella", "name": "Nutella" },
+            { "id": "cheese-pista", "name": "Pista" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puddings",
+      "title": "Puddings",
+      "description": "Comforting layers, creamy textures and nostalgic flavours.",
+      "emoji": "🍮",
+      "groups": [
+        {
+          "title": "Pudding Selection",
+          "items": [
+            { "id": "pudding-banana", "name": "Banana Pudding" },
+            { "id": "pudding-apple", "name": "Apple Pudding" },
+            { "id": "pudding-chocolate", "name": "Chocolate Pudding" },
+            { "id": "pudding-biscuit", "name": "Biscuit Pudding" },
+            { "id": "pudding-biscoff", "name": "Biscoff Pudding" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-tins",
+      "title": "Sweet Tins",
+      "description": "Giftable little collections for sharing — or keeping all to yourself. Tin sizes, combinations and presentation can be customised.",
+      "emoji": "🎁",
+      "groups": [
+        {
+          "title": "Our Tin Collection",
+          "items": [
+            { "id": "tin-brownie", "name": "Brownie Tins" },
+            { "id": "tin-cookie", "name": "Cookie Tins" },
+            { "id": "tin-brookie", "name": "Brookie Tins" },
+            { "id": "tin-mousse", "name": "Mousse Tins" },
+            { "id": "tin-brownie-bite", "name": "Brownie Bite Tubs" },
+            { "id": "tin-dry-cake", "name": "Dry Cake Tins" }
+          ]
+        },
+        {
+          "title": "Special Editions",
+          "items": [
+            { "id": "tin-loaf", "name": "Loaf Tins" },
+            { "id": "tin-kinder-joy-brownie", "name": "Kinder Joy Brownie Tins" },
+            { "id": "tin-dream-cake", "name": "Dream Cake Tin" },
+            {
+              "id": "tin-triple-chocolate-mousse",
+              "name": "Triple Chocolate Mousse Cake Tin"
+            },
+            { "id": "tin-cheesecake", "name": "Cheesecake Tin" },
+            { "id": "tin-pudding", "name": "Pudding Tins" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chocolates",
+      "title": "Chocolates",
+      "description": "Handcrafted chocolate treats for gifting and indulging.",
+      "emoji": "🍫",
+      "groups": [
+        {
+          "title": "Chocolate Collection",
+          "items": [
+            { "id": "choco-bars", "name": "Chocolate Bars" },
+            { "id": "choco-truffle-balls", "name": "Truffle Balls" },
+            { "id": "choco-bark", "name": "Chocolate Bark" },
+            { "id": "choco-mini", "name": "Mini Chocolates" },
+            { "id": "choco-piled", "name": "Piled Chocolates" },
+            { "id": "choco-kunafa", "name": "Kunafa" },
+            { "id": "choco-cake-sickles", "name": "Cake-sickles" },
+            { "id": "choco-lollipops", "name": "Chocolate Lollipops" },
+            {
+              "id": "choco-almond-clusters",
+              "name": "Chocolate Almond Clusters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fillings",
+      "title": "Chocolate Fillings",
+      "description": "A selection of fillings for layered cakes, brownies and more. Ask us about pairing flavours and fillings for your custom creation.",
+      "emoji": "✨",
+      "groups": [
+        {
+          "title": "Classic Fillings",
+          "items": [
+            { "id": "fill-elaichi", "name": "Elaichi", "searchQuery": "cardamom dessert" },
+            { "id": "fill-ganache", "name": "Ganache" },
+            { "id": "fill-rice-krispies", "name": "Rice Krispies" },
+            { "id": "fill-fruit", "name": "Fruit Filled" },
+            { "id": "fill-berries", "name": "Berries" },
+            { "id": "fill-dry-fruits", "name": "Dry Fruits" }
+          ]
+        },
+        {
+          "title": "Flavoured Cream & More",
+          "items": [
+            { "id": "fill-flavoured-cream", "name": "Flavoured Cream Fillings" },
+            { "id": "fill-chocolate-mousse", "name": "Chocolate Mousse" },
+            { "id": "fill-cake-layers", "name": "Cake Layers Filled" },
+            { "id": "fill-brownie", "name": "Brownie Filled" },
+            { "id": "fill-fruit-compote", "name": "Fruit Compote Filled" },
+            { "id": "fill-nutella", "name": "Nutella" },
+            { "id": "fill-biscoff", "name": "Biscoff" }
+          ]
+        }
+      ]
+    }
+  ]
+}

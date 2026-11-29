@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-choco-50: #faf6f3;
+  --color-choco-100: #f3ebe4;
+  --color-choco-200: #e5d5c8;
+  --color-choco-300: #d4b8a4;
+  --color-choco-400: #c49a7e;
+  --color-choco-500: #a87a5c;
+  --color-choco-600: #8b5e44;
+  --color-choco-700: #6f4a38;
+  --color-choco-800: #5c3f32;
+  --color-choco-900: #4d362c;
+  --color-choco-950: #2a1c16;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-choco-50);
+  color: var(--color-choco-950);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}

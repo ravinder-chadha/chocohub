@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image credits | The Choco Hub Co.</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 40rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+        color: #2a1c16;
+      }
+      a {
+        color: #6f4a38;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Image credits</h1>
+    <p>
+      Menu photos are sourced from
+      <a href="https://pixabay.com" target="_blank" rel="noopener">Pixabay</a>
+      via <code>scripts/fetch_menu_images.py</code>. Run that script with
+      <code>PIXABAY_API_KEY</code> set to populate
+      <code>scripts/image-manifest.json</code> and list photographers here.
+    </p>
+    <p><a href="/">← Back to menu</a></p>
+    <ul id="credits"></ul>
+    <script>
+      fetch("/image-manifest.json")
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => [])
+        .then((items) => {
+          const ul = document.getElementById("credits");
+          if (!items.length) {
+            ul.innerHTML = "<li>No manifest yet — images use the site placeholder until you run the fetch script.</li>";
+            return;
+          }
+          ul.innerHTML = items
+            .map(
+              (m) =>
+                `<li><strong>${m.name}</strong> — Photo by <a href="${m.pageURL}">${m.user}</a> on Pixabay</li>`
+            )
+            .join("");
+        });
+    </script>
+  </body>
+</html>
