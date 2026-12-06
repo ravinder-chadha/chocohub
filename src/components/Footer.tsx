@@ -20,7 +20,9 @@ export function Footer() {
             {site.phoneE164}
           </a>
         </p>
-        <p className="mt-6 text-xs text-choco-500">Photos from our kitchen.</p>
+        <p className="mt-6 text-xs text-choco-500">
+          Photos are for design inspiration only; every cake is custom-made to order.
+        </p>
       </div>
     </footer>
   );
