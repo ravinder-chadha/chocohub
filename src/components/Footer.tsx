@@ -20,12 +20,7 @@ export function Footer() {
             {site.phoneE164}
           </a>
         </p>
-        <p className="mt-6 text-xs text-choco-500">
-          Menu images may be illustrative stock photos.{" "}
-          <a href="/attribution.html" className="underline-offset-2 hover:underline">
-            Image credits
-          </a>
-        </p>
+        <p className="mt-6 text-xs text-choco-500">Photos from our kitchen.</p>
       </div>
     </footer>
   );

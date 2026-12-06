@@ -9,50 +9,157 @@
         {
           "title": "Classic Cakes",
           "items": [
-            { "id": "cake-vanilla", "name": "Vanilla" },
-            { "id": "cake-chocolate", "name": "Chocolate" },
-            { "id": "cake-red-velvet", "name": "Red Velvet" },
-            { "id": "cake-truffle", "name": "Truffle" },
-            { "id": "cake-butterscotch", "name": "Butterscotch" },
-            { "id": "cake-mix-fruit", "name": "Mix Fruit" },
-            { "id": "cake-strawberry", "name": "Strawberry" },
-            { "id": "cake-blueberry", "name": "Blueberry" },
-            { "id": "cake-black-forest", "name": "Black Forest" },
-            { "id": "cake-pineapple", "name": "Pineapple" },
-            { "id": "cake-confetti", "name": "Confetti Cake" },
-            { "id": "cake-chocolate-strawberry", "name": "Chocolate Strawberry" }
+            {
+              "id": "cake-vanilla",
+              "name": "Vanilla",
+              "description": "A soft vanilla sponge with a clean, milky sweetness and a tender crumb. A quiet classic on its own, or the base of a celebration cake."
+            },
+            {
+              "id": "cake-chocolate",
+              "name": "Chocolate",
+              "description": "Deep cocoa sponge with a rich, rounded chocolate flavour in every slice. Baked for anyone who wants the chocolate to lead."
+            },
+            {
+              "id": "cake-red-velvet",
+              "name": "Red Velvet",
+              "description": "A vivid red velvet crumb with a gentle cocoa note and a soft, plush bite. Made for celebrations that want a little colour."
+            },
+            {
+              "id": "cake-truffle",
+              "name": "Truffle",
+              "description": "A dense chocolate truffle cake, closer to a ganache-rich bite than a light sponge. Intensely chocolatey, and best shared in small slices."
+            },
+            {
+              "id": "cake-butterscotch",
+              "name": "Butterscotch",
+              "description": "Warm butterscotch through a soft crumb, with that toasted caramel sweetness. Golden, comforting, and easy to love."
+            },
+            {
+              "id": "cake-mix-fruit",
+              "name": "Mix Fruit",
+              "description": "A light cake studded with mixed fruit, so each slice brings a different sweet note. Bright, juicy, and made for daytime celebrations."
+            },
+            {
+              "id": "cake-strawberry",
+              "name": "Strawberry",
+              "description": "Soft sponge carrying a fresh strawberry flavour, gently sweet and pretty in the cut. A birthday favourite when you want something fruity."
+            },
+            {
+              "id": "cake-blueberry",
+              "name": "Blueberry",
+              "description": "Blueberry folded through a tender cake, with little bursts of fruit in a soft crumb. Sweet, slightly tangy, and quietly lush."
+            },
+            {
+              "id": "cake-black-forest",
+              "name": "Black Forest",
+              "description": "Chocolate layers with the classic black forest pairing of cherry and cream. Dark, fruity, and dressed for a celebration."
+            },
+            {
+              "id": "cake-pineapple",
+              "name": "Pineapple",
+              "description": "A sunny pineapple cake with bright, tropical sweetness in the crumb. Light enough for a crowd, and fragrant when it is cut."
+            },
+            {
+              "id": "cake-confetti",
+              "name": "Confetti Cake",
+              "description": "Vanilla crumb scattered with confetti colours, baked for birthdays and any excuse to celebrate. Fun to slice, and sweet in the simplest way."
+            },
+            {
+              "id": "cake-chocolate-strawberry",
+              "name": "Chocolate Strawberry",
+              "description": "Chocolate cake meets strawberry, so the richness has a bright fruit edge. Indulgent and fresh in the same slice."
+            }
           ]
         },
         {
           "title": "Signature & Special Cakes",
           "items": [
-            { "id": "cake-biscoff", "name": "Biscoff" },
-            { "id": "cake-nutella", "name": "Nutella" },
-            { "id": "cake-chocolate-mousse", "name": "Chocolate Mousse" },
-            { "id": "cake-banana-strawberry", "name": "Banana Strawberry Cake" },
-            { "id": "cake-chai-pudding", "name": "Chai Pudding Cake" },
+            {
+              "id": "cake-biscoff",
+              "name": "Biscoff",
+              "description": "Caramelised biscuit flavour baked into a soft cake, with that spiced Biscoff sweetness. The cookie, in celebration-cake form."
+            },
+            {
+              "id": "cake-nutella",
+              "name": "Nutella",
+              "description": "Hazelnut-cocoa richness running through a soft chocolate cake. Deep, glossy, and unmistakably Nutella."
+            },
+            {
+              "id": "cake-chocolate-mousse",
+              "name": "Chocolate Mousse",
+              "description": "Chocolate cake with a mousse-like lightness, airy on the spoon and still full of cocoa. A softer, creamier celebration cake."
+            },
+            {
+              "id": "cake-banana-strawberry",
+              "name": "Banana Strawberry Cake",
+              "description": "Ripe banana and strawberry together in one cake, sweet fruit against a tender crumb. Familiar, fragrant, and a little nostalgic."
+            },
+            {
+              "id": "cake-chai-pudding",
+              "name": "Chia Pudding Cake",
+              "description": "A chia pudding cake with a soft set and a gentle, wholesome sweetness. Lightly textured, and made for a quieter kind of treat."
+            },
             {
               "id": "cake-strawberry-lemon",
-              "name": "Strawberry / Lemon Cake"
+              "name": "Strawberry / Lemon Cake",
+              "description": "Strawberry sweetness lifted by lemon, so the cake tastes bright rather than heavy. Fresh, fragrant, and lovely for warm-weather orders."
             },
             {
               "id": "cake-pista-choco-strawberry",
-              "name": "Pista Choco Strawberry Cake"
+              "name": "Pista Choco Strawberry Cake",
+              "description": "Pistachio, chocolate, and strawberry in one celebratory cake. Nutty, rich, and fruity in the same slice."
             },
-            { "id": "cake-rainbow", "name": "Rainbow Cake" },
-            { "id": "cake-litchi", "name": "Litchi Cake" },
-            { "id": "cake-coffee", "name": "Coffee Cake" },
+            {
+              "id": "cake-rainbow",
+              "name": "Rainbow Cake",
+              "description": "Sponge in rainbow bands, baked so the colour shows the moment it is cut. A celebration cake that is as cheerful as it looks."
+            },
+            {
+              "id": "cake-litchi",
+              "name": "Litchi Cake",
+              "description": "Delicate litchi flavour in a soft cake, floral and lightly perfumed. A special order when you want something a little unusual."
+            },
+            {
+              "id": "cake-coffee",
+              "name": "Coffee Cake",
+              "description": "A coffee-scented cake with a warm, roasted sweetness and a soft crumb. Best with the same mood as a slow cup of coffee."
+            },
             {
               "id": "cake-marble",
               "name": "Marble Cake",
+              "description": "Vanilla and chocolate swirled together, so every slice has both. A classic marble cake with a tender crumb.",
               "searchQuery": "marble layer cake"
             },
-            { "id": "cake-sooji-cream", "name": "Sooji Cream Cake" },
-            { "id": "cake-gulab-jamun", "name": "Gulab Jamun Cake" },
-            { "id": "cake-rasmalai", "name": "Rasmalai Cake" },
-            { "id": "cake-motichoor", "name": "Motichoor Cake" },
-            { "id": "cake-rose", "name": "Rose Cake" },
-            { "id": "cake-rose-pista", "name": "Rose Pista Cake" }
+            {
+              "id": "cake-sooji-cream",
+              "name": "Sooji Cream Cake",
+              "description": "Sooji cake with a cream finish, gently sweet and softly grainy in the best way. A homely flavour dressed for sharing."
+            },
+            {
+              "id": "cake-gulab-jamun",
+              "name": "Gulab Jamun Cake",
+              "description": "Gulab jamun flavour baked into cake, with that rose and cardamom syrup sweetness. Festive, fragrant, and made for celebrations."
+            },
+            {
+              "id": "cake-rasmalai",
+              "name": "Rasmalai Cake",
+              "description": "Rasmalai in cake form: soft, milky, and scented like saffron and cardamom. A celebration favourite that tastes like the mithai."
+            },
+            {
+              "id": "cake-motichoor",
+              "name": "Motichoor Cake",
+              "description": "Motichoor laddoo flavour carried into a soft cake, rich and festively sweet. Bright, traditional, and made for sharing."
+            },
+            {
+              "id": "cake-rose",
+              "name": "Rose Cake",
+              "description": "A rose-scented cake, floral and lightly sweet, with a soft romantic crumb. Delicate rather than heavy."
+            },
+            {
+              "id": "cake-rose-pista",
+              "name": "Rose Pista Cake",
+              "description": "Rose and pistachio together, floral perfume against a nutty crumb. A special cake for occasions that want something fragrant."
+            }
           ]
         }
       ]
@@ -68,36 +175,104 @@
           "items": [
             {
               "id": "dry-whole-wheat-jaggery",
-              "name": "Whole Wheat Jaggery Cake"
+              "name": "Whole Wheat Jaggery Cake",
+              "description": "Whole wheat crumb sweetened with jaggery, earthy and gently caramelised. A tea-time cake with a homely, wholesome taste."
             },
-            { "id": "dry-fruit-nut", "name": "Fruit & Nut Cake" },
-            { "id": "dry-chocolate", "name": "Chocolate Cake" },
-            { "id": "dry-double-chocolate", "name": "Double Chocolate Cake" },
-            { "id": "dry-carrot", "name": "Carrot Cake" },
-            { "id": "dry-lemon-drizzle", "name": "Lemon Drizzle Cake" },
+            {
+              "id": "dry-fruit-nut",
+              "name": "Fruit & Nut Cake",
+              "description": "A close-textured cake packed with fruit and nuts, rich without a frosting. Slices neatly for tea, gifting, or a full tin."
+            },
+            {
+              "id": "dry-chocolate",
+              "name": "Chocolate Cake",
+              "description": "A dry-style chocolate cake with a firm, tender crumb and a clear cocoa flavour. Easy to slice, and good with tea."
+            },
+            {
+              "id": "dry-double-chocolate",
+              "name": "Double Chocolate Cake",
+              "description": "Chocolate cake with an extra hit of cocoa, darker and more intense than a simple loaf. For the days when one kind of chocolate is not enough."
+            },
+            {
+              "id": "dry-carrot",
+              "name": "Carrot Cake",
+              "description": "Grated carrot in a warmly spiced crumb, moist and gently sweet. A classic tea cake with a soft, homely bite."
+            },
+            {
+              "id": "dry-lemon-drizzle",
+              "name": "Lemon Drizzle Cake",
+              "description": "A lemon loaf finished with a sharp drizzle that soaks into the crumb. Bright, buttery, and best while it is still fragrant."
+            },
             {
               "id": "dry-coconut-vanilla",
-              "name": "Coconut Vanilla with White Chocolate Drizzle Cake"
+              "name": "Coconut Vanilla with White Chocolate Drizzle Cake",
+              "description": "Vanilla and coconut in a tender loaf, finished with a white chocolate drizzle. Softly tropical, with a sweet snap on top."
             },
             {
               "id": "dry-marble",
               "name": "Marble Cake",
+              "description": "Vanilla and chocolate marbled through a loaf, so the swirl stays neat when sliced. A simple tea cake with both flavours in every piece.",
               "searchQuery": "marble loaf cake"
             },
-            { "id": "dry-chocolate-banana", "name": "Chocolate Banana Cake" },
-            { "id": "dry-banana", "name": "Banana Cake" },
-            { "id": "dry-rasmalai", "name": "Rasmalai Cake" },
-            { "id": "dry-plum", "name": "Plum Cake" },
-            { "id": "dry-oreo-chocolate", "name": "Oreo Chocolate Cake" },
-            { "id": "dry-blueberry", "name": "Blueberry Dry Cake" },
-            { "id": "dry-butter", "name": "Butter Cake" },
-            { "id": "dry-orange", "name": "Orange Cake" },
-            { "id": "dry-sooji-jaggery", "name": "Sooji Jaggery Cake" },
-            { "id": "dry-dates-walnut", "name": "Dates & Walnut Cake" },
-            { "id": "dry-biscoff", "name": "Biscoff Cake" },
+            {
+              "id": "dry-chocolate-banana",
+              "name": "Chocolate Banana Cake",
+              "description": "Ripe banana baked into chocolate cake, sweet and soft with a deep cocoa edge. Comforting, fragrant, and lovely while still a little warm."
+            },
+            {
+              "id": "dry-banana",
+              "name": "Banana Cake",
+              "description": "A straightforward banana cake, sweet with ripe fruit and a tender crumb. The kind of slice that belongs next to evening tea."
+            },
+            {
+              "id": "dry-rasmalai",
+              "name": "Rasmalai Cake",
+              "description": "Rasmalai flavour in a dry cake, milky and lightly floral. Festive sweetness without the frosting."
+            },
+            {
+              "id": "dry-plum",
+              "name": "Plum Cake",
+              "description": "A rich plum cake, dark with fruit and warm spice. Made for gifting, festivals, and thick slices with tea."
+            },
+            {
+              "id": "dry-oreo-chocolate",
+              "name": "Oreo Chocolate Cake",
+              "description": "Chocolate cake studded with Oreo, cocoa-dark with bits of biscuit in the crumb. Playful, sweet, and very easy to finish."
+            },
+            {
+              "id": "dry-blueberry",
+              "name": "Blueberry Dry Cake",
+              "description": "Blueberries baked through a simple dry cake, juicy against a soft crumb. Lightly sweet, and good for an everyday slice."
+            },
+            {
+              "id": "dry-butter",
+              "name": "Butter Cake",
+              "description": "A plain butter cake with a golden crust and a fine, tender crumb. Simple, rich, and made to be sliced thick."
+            },
+            {
+              "id": "dry-orange",
+              "name": "Orange Cake",
+              "description": "Orange in a sunny loaf, fragrant and gently tangy. A bright tea cake that tastes freshly baked."
+            },
+            {
+              "id": "dry-sooji-jaggery",
+              "name": "Sooji Jaggery Cake",
+              "description": "Sooji sweetened with jaggery, with a soft grain and a warm caramel note. Homely, lightly sweet, and comforting with tea."
+            },
+            {
+              "id": "dry-dates-walnut",
+              "name": "Dates & Walnut Cake",
+              "description": "Dates and walnut in a moist, close crumb, naturally sweet and a little toasty. A sturdy tea cake that slices cleanly."
+            },
+            {
+              "id": "dry-biscoff",
+              "name": "Biscoff Cake",
+              "description": "Biscoff flavour baked into a dry cake, caramelised, spiced, and biscuit-sweet. Easy to pack, and hard to save for later."
+            },
             {
               "id": "dry-pineapple-upside-down",
-              "name": "Pineapple Upside Down Cake"
+              "name": "Pineapple Upside Down Cake",
+              "description": "Pineapple caramelised on the base, then turned out so the fruit shines on top. Sticky, golden, and fragrant in every slice."
             }
           ]
         }
@@ -112,32 +287,106 @@
         {
           "title": "Classic & Wholesome",
           "items": [
-            { "id": "cookie-butter", "name": "Butter Cookies" },
-            { "id": "cookie-oats-raisin", "name": "Oats & Raisin Cookies" },
-            { "id": "cookie-whole-wheat", "name": "Whole Wheat Cookies" },
-            { "id": "cookie-coconut", "name": "Coconut" },
-            { "id": "cookie-chocolate", "name": "Chocolate" },
-            { "id": "cookie-marble", "name": "Marble" },
-            { "id": "cookie-jeera", "name": "Jeera", "searchQuery": "cumin cookies" },
-            { "id": "cookie-cashew", "name": "Cashew" },
-            { "id": "cookie-ragi-chocolate", "name": "Ragi Chocolate" },
-            { "id": "cookie-methi-chilli", "name": "Methi Chilli Puff" }
+            {
+              "id": "cookie-butter",
+              "name": "Butter Cookies",
+              "description": "Classic butter cookies with a crisp edge and a melt-away centre. Simple, golden, and made for the biscuit tin."
+            },
+            {
+              "id": "cookie-oats-raisin",
+              "name": "Oats & Raisin Cookies",
+              "description": "Oats and raisins in a chewy cookie, gently sweet and a little hearty. A tin favourite for tea and travel."
+            },
+            {
+              "id": "cookie-whole-wheat",
+              "name": "Whole Wheat Cookies",
+              "description": "Whole wheat cookies with a nutty, toasty flavour and a firmer bite. A simpler sweet when you still want a proper cookie."
+            },
+            {
+              "id": "cookie-coconut",
+              "name": "Coconut Cookies",
+              "description": "Coconut cookies with a golden bake, sweet and lightly crisp. Fragrant, and lovely with a hot drink."
+            },
+            {
+              "id": "cookie-chocolate",
+              "name": "Chocolate Cookies",
+              "description": "A proper chocolate cookie, cocoa-rich with a soft centre. For the orders that just want chocolate, baked small."
+            },
+            {
+              "id": "cookie-marble",
+              "name": "Marble Cookies",
+              "description": "Vanilla and chocolate swirled into one cookie, so both flavours show on the surface. Pretty in a tin, and sweet either way."
+            },
+            {
+              "id": "cookie-jeera",
+              "name": "Jeera Cookies",
+              "description": "Savoury jeera cookies, crisp and warmly spiced with cumin. A tea-time biscuit that leans savoury rather than sugary.",
+              "searchQuery": "cumin cookies"
+            },
+            {
+              "id": "cookie-cashew",
+              "name": "Cashew Cookies",
+              "description": "Cashew cookies with a rich, nutty sweetness and a short, tender bite. Buttery enough to feel special, simple enough for every day."
+            },
+            {
+              "id": "cookie-ragi-chocolate",
+              "name": "Ragi Chocolate Cookies",
+              "description": "Ragi and chocolate together, earthy grain against a cocoa sweetness. A sturdier cookie with a wholesome note."
+            },
+            {
+              "id": "cookie-methi-chilli",
+              "name": "Methi Chilli Puff Cookies",
+              "description": "A savoury methi chilli puff cookie, flaky, warm, and gently hot. Made for snacking when you do not want dessert."
+            }
           ]
         },
         {
           "title": "Signature & Savoury",
           "items": [
-            { "id": "cookie-almonds", "name": "Almonds" },
-            { "id": "cookie-red-velvet", "name": "Red Velvet" },
-            { "id": "cookie-orange", "name": "Orange" },
-            { "id": "cookie-lemon-sugar", "name": "Lemon Sugar" },
-            { "id": "cookie-nutella", "name": "Nutella" },
-            { "id": "cookie-choco-chip", "name": "Choco Chip Cookies" },
-            { "id": "cookie-brookie", "name": "Brookie" },
-            { "id": "cookie-chilli-garlic", "name": "Chilli Garlic Crackers" },
+            {
+              "id": "cookie-almonds",
+              "name": "Almond Cookies",
+              "description": "Almond cookies with a toasted nut flavour and a delicate crunch. Buttery, fragrant, and good by the handful."
+            },
+            {
+              "id": "cookie-red-velvet",
+              "name": "Red Velvet Cookies",
+              "description": "Red velvet in cookie form, soft and cocoa-tinted with that familiar plush sweetness. A small version of the celebration cake."
+            },
+            {
+              "id": "cookie-orange",
+              "name": "Orange Cookies",
+              "description": "Orange zest baked into a bright cookie, fragrant and lightly tangy. Crisp at the edge, sunny in the middle."
+            },
+            {
+              "id": "cookie-lemon-sugar",
+              "name": "Lemon Sugar Cookies",
+              "description": "Lemon and sugar on a crisp cookie, sharp, sweet, and sparkling. A small bite that tastes freshly zested."
+            },
+            {
+              "id": "cookie-nutella",
+              "name": "Nutella Cookies",
+              "description": "Nutella baked into a soft cookie, hazelnut-rich with a chocolate centre. Indulgent, and best while still a little warm."
+            },
+            {
+              "id": "cookie-choco-chip",
+              "name": "Choco Chip Cookies",
+              "description": "A classic choco chip cookie, golden dough studded with pockets of chocolate. Soft in the centre, with chips that stay melty."
+            },
+            {
+              "id": "cookie-brookie",
+              "name": "Brookie",
+              "description": "Where a brownie meets a cookie: fudgy underneath, with a baked cookie top. Two cravings in one piece."
+            },
+            {
+              "id": "cookie-chilli-garlic",
+              "name": "Chilli Garlic Crackers",
+              "description": "Crisp crackers with chilli and garlic, savoury, hot, and snackable. A salty counterpoint to the sweet cookie tins."
+            },
             {
               "id": "cookie-brown-butter-biscoff",
-              "name": "Brown Butter Biscoff Cookie"
+              "name": "Brown Butter Biscoff Cookie",
+              "description": "Brown butter and Biscoff in one cookie, nutty, caramelised, and deeply toasted. A signature bite with a spiced biscuit finish."
             }
           ]
         }
@@ -152,23 +401,60 @@
         {
           "title": "Classic Bases",
           "items": [
-            { "id": "cupcake-chocolate", "name": "Chocolate" },
-            { "id": "cupcake-vanilla", "name": "Vanilla" },
-            { "id": "cupcake-red-velvet", "name": "Red Velvet" }
+            {
+              "id": "cupcake-chocolate",
+              "name": "Chocolate",
+              "description": "A chocolate cupcake with a soft cocoa crumb, finished as a single-serve treat. Rich enough to feel like a full slice of cake."
+            },
+            {
+              "id": "cupcake-vanilla",
+              "name": "Vanilla",
+              "description": "A vanilla cupcake with a fine, tender crumb and a clean sweet flavour. The little cake for when you want something classic."
+            },
+            {
+              "id": "cupcake-red-velvet",
+              "name": "Red Velvet",
+              "description": "Red velvet as a cupcake, with a plush crumb and a gentle cocoa note. Celebration colour, baked in a size for one."
+            }
           ]
         },
         {
           "title": "Signature Flavours",
           "items": [
-            { "id": "cupcake-cold-coffee", "name": "Cold Coffee Cupcake" },
-            { "id": "cupcake-cherry-almond", "name": "Cherry Almond" },
-            { "id": "cupcake-nutella", "name": "Nutella" },
-            { "id": "cupcake-rose", "name": "Rose" },
-            { "id": "cupcake-pista", "name": "Pista" },
-            { "id": "cupcake-banana", "name": "Banana" },
+            {
+              "id": "cupcake-cold-coffee",
+              "name": "Cold Coffee Cupcake",
+              "description": "Cold coffee flavour in a cupcake, milky, roasted, and softly sweet. The drink, in a bite you can hold."
+            },
+            {
+              "id": "cupcake-cherry-almond",
+              "name": "Cherry Almond",
+              "description": "Cherry and almond in a small cake, fruity against a nutty sweetness. Delicate, fragrant, and easy to share out."
+            },
+            {
+              "id": "cupcake-nutella",
+              "name": "Nutella",
+              "description": "A Nutella cupcake, hazelnut-cocoa rich with a soft, sweet crumb. A small cake that still tastes like the jar."
+            },
+            {
+              "id": "cupcake-rose",
+              "name": "Rose",
+              "description": "A rose cupcake, floral and lightly perfumed, with a soft sweetness. Gentle, romantic, and not overly sugary."
+            },
+            {
+              "id": "cupcake-pista",
+              "name": "Pista",
+              "description": "Pistachio in a cupcake, nutty and pale, with a tender crumb. A quieter flavour for anyone who loves pista."
+            },
+            {
+              "id": "cupcake-banana",
+              "name": "Banana",
+              "description": "Ripe banana baked into a soft cupcake, sweet and fragrant. A little cake with the comfort of banana bread."
+            },
             {
               "id": "cupcake-any-flavour",
               "name": "Or any cake flavour",
+              "description": "A cupcake in any cake flavour from the menu, baked to the same soft finish. Tell us the flavour when you order.",
               "searchQuery": "assorted cupcakes"
             }
           ]
@@ -184,22 +470,66 @@
         {
           "title": "Brownies",
           "items": [
-            { "id": "brownie-triple-chocolate", "name": "Triple Chocolate Brownie" },
-            { "id": "brownie-cake", "name": "Cake Brownie" },
-            { "id": "brownie-fudge", "name": "Fudge Brownie" },
-            { "id": "brownie-pista", "name": "Pista Brownie" },
-            { "id": "brownie-biscoff", "name": "Biscoff Brownie" },
-            { "id": "brownie-peanut-butter", "name": "Peanut Butter Brownie" }
+            {
+              "id": "brownie-triple-chocolate",
+              "name": "Triple Chocolate Brownie",
+              "description": "Three kinds of chocolate in one fudgy brownie, dark, glossy, and intense. A dense square for serious chocolate orders."
+            },
+            {
+              "id": "brownie-cake",
+              "name": "Cake Brownie",
+              "description": "A cake brownie with a lighter, more cakey crumb than a fudge square. Still chocolatey, and easier to eat as a full piece."
+            },
+            {
+              "id": "brownie-fudge",
+              "name": "Fudge Brownie",
+              "description": "A classic fudge brownie, dense and moist with a shiny top. Rich cocoa, and best in small squares."
+            },
+            {
+              "id": "brownie-pista",
+              "name": "Pista Brownie",
+              "description": "Pistachio brownie, nutty and fragrant against a chocolate base. A fudgy square with a clear pista note."
+            },
+            {
+              "id": "brownie-biscoff",
+              "name": "Biscoff Brownie",
+              "description": "Biscoff baked into a fudgy brownie, caramelised biscuit against deep chocolate. Spiced, sweet, and very hard to share."
+            },
+            {
+              "id": "brownie-peanut-butter",
+              "name": "Peanut Butter Brownie",
+              "description": "Peanut butter swirled through a chocolate brownie, salty-sweet and fudgy. A rich square with a toasted nut finish."
+            }
           ]
         },
         {
           "title": "More Indulgent Bakes",
           "items": [
-            { "id": "brownie-dates-walnut", "name": "Dates & Walnut Brownie" },
-            { "id": "blondie-almond", "name": "Almond Blondie" },
-            { "id": "blondie-rose-pista", "name": "Rose Pista Blondie" },
-            { "id": "brownie-nutella", "name": "Nutella Brownie" },
-            { "id": "brownie-chocolate-loaded", "name": "Chocolate Loaded Brownie" }
+            {
+              "id": "brownie-dates-walnut",
+              "name": "Dates & Walnut Brownie",
+              "description": "Dates and walnut in a chocolate brownie, sticky fruit against a toasty crunch. Dark, sweet, and a little rustic."
+            },
+            {
+              "id": "blondie-almond",
+              "name": "Almond Brownie",
+              "description": "An almond brownie with a toasted nut flavour and a chewy, rich crumb. Buttery, fragrant, and sweeter than a dark chocolate square."
+            },
+            {
+              "id": "blondie-rose-pista",
+              "name": "Rose Pista Brownie",
+              "description": "Rose and pistachio in a brownie, floral perfume over a nutty, fudgy crumb. Fragrant, gently sweet, and a little unexpected."
+            },
+            {
+              "id": "brownie-nutella",
+              "name": "Nutella Brownie",
+              "description": "Nutella swirled through a fudgy brownie, hazelnut-rich and glossy. Extra chocolate, with that familiar jar sweetness."
+            },
+            {
+              "id": "brownie-chocolate-loaded",
+              "name": "Chocolate Loaded Brownie",
+              "description": "A brownie loaded with chocolate, fudgy at the centre and packed with cocoa. The richest square on the brownie menu."
+            }
           ]
         }
       ]
@@ -213,20 +543,56 @@
         {
           "title": "Cheesecake Flavours",
           "items": [
-            { "id": "cheese-strawberry", "name": "Strawberry" },
-            { "id": "cheese-strawberry-biscoff", "name": "Strawberry Biscoff" },
-            { "id": "cheese-biscoff", "name": "Biscoff" },
-            { "id": "cheese-oreo", "name": "Oreo" },
-            { "id": "cheese-chocolate", "name": "Chocolate" }
+            {
+              "id": "cheese-strawberry",
+              "name": "Strawberry",
+              "description": "A strawberry cheesecake, creamy and cool, with a bright fruit top. Sweet, slightly tangy, and made for sharing by the slice."
+            },
+            {
+              "id": "cheese-strawberry-biscoff",
+              "name": "Strawberry Biscoff",
+              "description": "Strawberry and Biscoff in one cheesecake, fresh fruit against caramelised biscuit. Creamy, spiced, and a little crunchy at the base."
+            },
+            {
+              "id": "cheese-biscoff",
+              "name": "Biscoff",
+              "description": "A Biscoff cheesecake, thick and creamy, with that spiced biscuit flavour through the filling. Sweet, and finished so the biscuit still shows."
+            },
+            {
+              "id": "cheese-oreo",
+              "name": "Oreo",
+              "description": "Cookies-and-cream cheesecake with Oreo through the filling and the base. Cool, sweet, and speckled with dark crumbs."
+            },
+            {
+              "id": "cheese-chocolate",
+              "name": "Chocolate",
+              "description": "A chocolate cheesecake, dense and silky, with cocoa running through the cream. Richer than a fruit cheesecake, and best sliced thin."
+            }
           ]
         },
         {
           "title": "More Flavours",
           "items": [
-            { "id": "cheese-blueberry", "name": "Blueberry" },
-            { "id": "cheese-motichoor", "name": "Motichoor" },
-            { "id": "cheese-nutella", "name": "Nutella" },
-            { "id": "cheese-pista", "name": "Pista" }
+            {
+              "id": "cheese-blueberry",
+              "name": "Blueberry",
+              "description": "Blueberry cheesecake with a tangy fruit layer over a cool, creamy filling. Softly sweet, and pretty when it is cut."
+            },
+            {
+              "id": "cheese-motichoor",
+              "name": "Motichoor",
+              "description": "Motichoor laddoo flavour in a cheesecake, festive and creamy. A mithai-inspired dessert for celebrations."
+            },
+            {
+              "id": "cheese-nutella",
+              "name": "Nutella",
+              "description": "Nutella cheesecake, hazelnut-cocoa cream on a biscuit base. Glossy, rich, and familiar in the best way."
+            },
+            {
+              "id": "cheese-pista",
+              "name": "Pista",
+              "description": "Pistachio cheesecake, nutty and lightly floral, with a smooth creamy set. Pale, fragrant, and not overly sweet."
+            }
           ]
         }
       ]
@@ -240,11 +606,31 @@
         {
           "title": "Pudding Selection",
           "items": [
-            { "id": "pudding-banana", "name": "Banana Pudding" },
-            { "id": "pudding-apple", "name": "Apple Pudding" },
-            { "id": "pudding-chocolate", "name": "Chocolate Pudding" },
-            { "id": "pudding-biscuit", "name": "Biscuit Pudding" },
-            { "id": "pudding-biscoff", "name": "Biscoff Pudding" }
+            {
+              "id": "pudding-banana",
+              "name": "Banana Pudding",
+              "description": "Banana pudding in soft layers, ripe fruit against a cool, creamy spoonful. Nostalgic, sweet, and made to be scooped."
+            },
+            {
+              "id": "pudding-apple",
+              "name": "Apple Pudding",
+              "description": "Apple pudding with tender fruit and a gently spiced, soft bake. Warm in flavour, and comforting by the bowl."
+            },
+            {
+              "id": "pudding-chocolate",
+              "name": "Chocolate Pudding",
+              "description": "A chocolate pudding, smooth and dark, with a custard-like spoonful. Simple cocoa comfort, set for sharing."
+            },
+            {
+              "id": "pudding-biscuit",
+              "name": "Biscuit Pudding",
+              "description": "Biscuit pudding layered until the biscuits soften into the cream. A classic fridge dessert, sweet and easy to portion."
+            },
+            {
+              "id": "pudding-biscoff",
+              "name": "Biscoff Pudding",
+              "description": "Biscoff pudding with caramelised biscuit folded through a creamy set. Spiced, sweet, and spoonable."
+            }
           ]
         }
       ]
@@ -258,26 +644,71 @@
         {
           "title": "Our Tin Collection",
           "items": [
-            { "id": "tin-brownie", "name": "Brownie Tins" },
-            { "id": "tin-cookie", "name": "Cookie Tins" },
-            { "id": "tin-brookie", "name": "Brookie Tins" },
-            { "id": "tin-mousse", "name": "Mousse Tins" },
-            { "id": "tin-brownie-bite", "name": "Brownie Bite Tubs" },
-            { "id": "tin-dry-cake", "name": "Dry Cake Tins" }
+            {
+              "id": "tin-brownie",
+              "name": "Brownie Tins",
+              "description": "An assortment of brownie squares packed in a tin, ready to gift or keep. Fudgy pieces, boxed for sharing."
+            },
+            {
+              "id": "tin-cookie",
+              "name": "Cookie Tins",
+              "description": "A tin of cookies, mixed for gifting and snacking. Baked in small batches and packed so they travel well."
+            },
+            {
+              "id": "tin-brookie",
+              "name": "Brookie Tins",
+              "description": "Brookies packed in a tin, brownie and cookie in every piece. A gift box for people who cannot choose."
+            },
+            {
+              "id": "tin-mousse",
+              "name": "Mousse Tins",
+              "description": "Mousse set in a tin, light on the spoon and rich in cocoa. A chilled gift that still feels like a celebration dessert."
+            },
+            {
+              "id": "tin-brownie-bite",
+              "name": "Brownie Bite Tubs",
+              "description": "Brownie cut into bites and packed in a tub, so every piece is a small square. Easy to pass around, and very chocolatey."
+            },
+            {
+              "id": "tin-dry-cake",
+              "name": "Dry Cake Tins",
+              "description": "Slices of dry cake packed in a tin, neat for tea, travel, and gifting. Choose the loaf flavour when you order."
+            }
           ]
         },
         {
           "title": "Special Editions",
           "items": [
-            { "id": "tin-loaf", "name": "Loaf Tins" },
-            { "id": "tin-kinder-joy-brownie", "name": "Kinder Joy Brownie Tins" },
-            { "id": "tin-dream-cake", "name": "Dream Cake Tin" },
+            {
+              "id": "tin-loaf",
+              "name": "Loaf Tins",
+              "description": "A loaf cake packed in a tin, for gifting and travel. The same dry-cake flavours, boxed so they keep their shape."
+            },
+            {
+              "id": "tin-kinder-joy-brownie",
+              "name": "Kinder Joy Brownie Tins",
+              "description": "Brownie tins with a Kinder Joy surprise tucked in, sweet and playful. A gift box for birthdays and kids' orders."
+            },
+            {
+              "id": "tin-dream-cake",
+              "name": "Dream Cake Tin",
+              "description": "Dream cake packed in a tin, a soft celebratory bake boxed for gifting. Ask us for the flavour when you place the order."
+            },
             {
               "id": "tin-triple-chocolate-mousse",
-              "name": "Triple Chocolate Mousse Cake Tin"
+              "name": "Triple Chocolate Mousse Cake Tin",
+              "description": "Triple chocolate mousse cake in a tin, layered and intensely cocoa. A rich, gift-ready dessert for chocolate people."
             },
-            { "id": "tin-cheesecake", "name": "Cheesecake Tin" },
-            { "id": "tin-pudding", "name": "Pudding Tins" }
+            {
+              "id": "tin-cheesecake",
+              "name": "Cheesecake Tin",
+              "description": "Cheesecake packed in a tin, creamy and ready to gift or chill. Tell us the flavour from the cheesecake menu."
+            },
+            {
+              "id": "tin-pudding",
+              "name": "Pudding Tins",
+              "description": "Pudding packed in a tin, layered and ready to scoop. A soft, shareable dessert in a gift box."
+            }
           ]
         }
       ]
@@ -291,17 +722,50 @@
         {
           "title": "Chocolate Collection",
           "items": [
-            { "id": "choco-bars", "name": "Chocolate Bars" },
-            { "id": "choco-truffle-balls", "name": "Truffle Balls" },
-            { "id": "choco-bark", "name": "Chocolate Bark" },
-            { "id": "choco-mini", "name": "Mini Chocolates" },
-            { "id": "choco-piled", "name": "Piled Chocolates" },
-            { "id": "choco-kunafa", "name": "Kunafa" },
-            { "id": "choco-cake-sickles", "name": "Cake-sickles" },
-            { "id": "choco-lollipops", "name": "Chocolate Lollipops" },
+            {
+              "id": "choco-bars",
+              "name": "Chocolate Bars",
+              "description": "Handcrafted chocolate bars, snapped into sharing pieces. Clean chocolate, made for gifting and nibbling."
+            },
+            {
+              "id": "choco-truffle-balls",
+              "name": "Truffle Balls",
+              "description": "Round chocolate truffles with a soft, ganache-like centre. Small, rich, and finished for a sweet box."
+            },
+            {
+              "id": "choco-bark",
+              "name": "Chocolate Bark",
+              "description": "Chocolate bark broken into uneven shards. A casual slab for sharing straight from the box."
+            },
+            {
+              "id": "choco-mini",
+              "name": "Mini Chocolates",
+              "description": "Bite-size chocolates, small enough to offer a whole assortment. Made for gifting when you want variety in one box."
+            },
+            {
+              "id": "choco-piled",
+              "name": "Piled Chocolates",
+              "description": "Chocolates piled high for a generous gift, mixed pieces stacked in one arrangement. Abundant, and meant to be picked at."
+            },
+            {
+              "id": "choco-kunafa",
+              "name": "Kunafa",
+              "description": "Kunafa with its shredded, crisp pastry and a sweet, syrupy centre. A rich treat from the chocolate counter."
+            },
+            {
+              "id": "choco-cake-sickles",
+              "name": "Cake-sickles",
+              "description": "Cake on a stick, coated and easy to hold. A playful way to serve a slice, finished for parties and gifting."
+            },
+            {
+              "id": "choco-lollipops",
+              "name": "Chocolate Lollipops",
+              "description": "Chocolate lollipops on a stick, smooth and made to be handed out. A simple gift for parties and return favours."
+            },
             {
               "id": "choco-almond-clusters",
-              "name": "Chocolate Almond Clusters"
+              "name": "Chocolate Almond Clusters",
+              "description": "Toasted almonds bound in chocolate, clustered into crunchy bites. Nutty, rich, and good straight from the box."
             }
           ]
         }
@@ -316,24 +780,77 @@
         {
           "title": "Classic Fillings",
           "items": [
-            { "id": "fill-elaichi", "name": "Elaichi", "searchQuery": "cardamom dessert" },
-            { "id": "fill-ganache", "name": "Ganache" },
-            { "id": "fill-rice-krispies", "name": "Rice Krispies" },
-            { "id": "fill-fruit", "name": "Fruit Filled" },
-            { "id": "fill-berries", "name": "Berries" },
-            { "id": "fill-dry-fruits", "name": "Dry Fruits" }
+            {
+              "id": "fill-elaichi",
+              "name": "Elaichi",
+              "description": "An elaichi filling, fragrant with cardamom and gently sweet. A traditional note for layered cakes and custom bakes.",
+              "searchQuery": "cardamom dessert"
+            },
+            {
+              "id": "fill-ganache",
+              "name": "Ganache",
+              "description": "A smooth chocolate ganache filling, glossy and rich between layers. The classic way to make a cake taste deeply chocolatey."
+            },
+            {
+              "id": "fill-rice-krispies",
+              "name": "Rice Krispies",
+              "description": "Crisp rice cereal in a sweet filling, for crunch between softer layers. Light, snappy, and a fun contrast in a custom cake."
+            },
+            {
+              "id": "fill-fruit",
+              "name": "Fruit Filled",
+              "description": "A fruit filling, juicy and fresh, spread through the layers of a cake. Bright against chocolate, vanilla, or cream."
+            },
+            {
+              "id": "fill-berries",
+              "name": "Berries",
+              "description": "A berry filling, tart and jammy, for cakes that need a sharp fruit note. Sweetened just enough to sit between layers."
+            },
+            {
+              "id": "fill-dry-fruits",
+              "name": "Dry Fruits",
+              "description": "Dry fruits in the filling, chewy and nutty, for a richer festive layer. Texture and sweetness in one spread."
+            }
           ]
         },
         {
           "title": "Flavoured Cream & More",
           "items": [
-            { "id": "fill-flavoured-cream", "name": "Flavoured Cream Fillings" },
-            { "id": "fill-chocolate-mousse", "name": "Chocolate Mousse" },
-            { "id": "fill-cake-layers", "name": "Cake Layers Filled" },
-            { "id": "fill-brownie", "name": "Brownie Filled" },
-            { "id": "fill-fruit-compote", "name": "Fruit Compote Filled" },
-            { "id": "fill-nutella", "name": "Nutella" },
-            { "id": "fill-biscoff", "name": "Biscoff" }
+            {
+              "id": "fill-flavoured-cream",
+              "name": "Flavoured Cream Fillings",
+              "description": "Cream fillings in the flavour you choose, whipped smooth for layers and centres. Tell us the flavour when you build a custom cake."
+            },
+            {
+              "id": "fill-chocolate-mousse",
+              "name": "Chocolate Mousse Filled",
+              "description": "A chocolate mousse filling, airy and cocoa-rich, set inside cakes and tins. Lighter than ganache, and still thoroughly chocolate."
+            },
+            {
+              "id": "fill-cake-layers",
+              "name": "Cake Layers Filled",
+              "description": "Soft cake layers with filling between them, built the way you like. The base of a custom celebration cake."
+            },
+            {
+              "id": "fill-brownie",
+              "name": "Brownie Filled",
+              "description": "A brownie layer used as filling, fudgy against softer cake. Extra chocolate texture in a custom order."
+            },
+            {
+              "id": "fill-fruit-compote",
+              "name": "Fruit Compote Filled",
+              "description": "Fruit compote as a filling, soft and spoonable, with cooked fruit sweetness. A bright layer between cake or cream."
+            },
+            {
+              "id": "fill-nutella",
+              "name": "Nutella Filled",
+              "description": "Nutella used as the filling, hazelnut-cocoa rich and easy to layer. For cakes and bakes that should taste like the jar."
+            },
+            {
+              "id": "fill-biscoff",
+              "name": "Biscoff Filled",
+              "description": "Biscoff spread as the filling, caramelised, spiced, and biscuit-sweet. A warm layer for cakes, brownies, and custom bakes."
+            }
           ]
         }
       ]

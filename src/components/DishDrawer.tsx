@@ -39,7 +39,7 @@ export function DishDrawer({ open, onOpenChange, dish }: DishDrawerProps) {
             </Drawer.Title>
             <p className="mt-1 text-sm text-choco-600">{dish.category.title}</p>
             <p className="mt-4 text-sm leading-relaxed text-choco-700">
-              {dish.category.description}
+              {dish.item.description}
             </p>
             <a
               href={whatsappUrl(bookText)}

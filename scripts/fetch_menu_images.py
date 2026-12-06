@@ -184,17 +184,17 @@ def needs_fetch(
     prior_failures: set[str],
     manifest_ok: set[str],
 ) -> bool:
+    # Names stay in the signature for callers. A real file on disk is kept
+    # unless --force is set, so Drive photos are not replaced by stock images.
+    _ = (item_id, retry_failed, prior_failures, manifest_ok)
     if force:
         return True
     if not dest.is_file():
         return True
-    if retry_failed and item_id in prior_failures:
-        return True
-    if item_id not in manifest_ok:
-        return True
     digest = placeholder_digest()
     if digest is not None and hashlib.md5(dest.read_bytes()).hexdigest() == digest:
         return True
+    # Keep bakery photos already saved under public/images/menu/.
     return False
 
 

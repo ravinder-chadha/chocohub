@@ -27,6 +27,9 @@ export function MenuCard({ item, onSelect }: MenuCardProps) {
         <h3 className="line-clamp-2 text-sm font-medium leading-snug text-choco-900 sm:text-base">
           {item.name}
         </h3>
+        <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-choco-600 sm:text-sm">
+          {item.description}
+        </p>
       </div>
     </button>
   );
